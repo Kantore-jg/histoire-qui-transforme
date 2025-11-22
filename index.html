@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bujumbura Connect - Plateforme de digitalisation de la gestion des ménages et de la communication urbaine">
+    <title>Bujumbura Connect - Plateforme Citoyenne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Fixe -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Bujumbura Connect</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#actualites" class="nav-link">Actualités</a></li>
+                <li><a href="#signalement" class="nav-link">Signaler</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Accueil (Hero) -->
+    <section id="accueil" class="section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Bienvenue sur Bujumbura Connect</h2>
+                <p class="hero-description">
+                    Plateforme numérique centralisée pour améliorer la transparence, la gouvernance locale 
+                    et faciliter les échanges entre les citoyens et les services publics de Bujumbura.
+                </p>
+                <div class="hero-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">📢</div>
+                        <h3>Transparence</h3>
+                        <p>Accès aux informations officielles en temps réel</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚨</div>
+                        <h3>Signalement</h3>
+                        <p>Rapportez rapidement les problèmes de votre quartier</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📋</div>
+                        <h3>Services</h3>
+                        <p>Démarches administratives simplifiées</p>
+                    </div>
+                </div>
+                <a href="#signalement" class="cta-button">Signaler un problème</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Actualités Officielles -->
+    <section id="actualites" class="section">
+        <div class="container">
+            <h2 class="section-title">Actualités Officielles</h2>
+            <p class="section-subtitle">Restez informé des dernières communications de la mairie</p>
+            <div class="news-grid" id="newsGrid">
+                <!-- Les articles seront générés dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Espace Signalement -->
+    <section id="signalement" class="section">
+        <div class="container">
+            <h2 class="section-title">Espace Signalement</h2>
+            <p class="section-subtitle">Signalez un problème dans votre quartier</p>
+            <form id="reportForm" class="report-form">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                </div>
+                
+                <div class="form-group">
+                    <label for="quartier">Quartier *</label>
+                    <select id="quartier" name="quartier" required>
+                        <option value="">Sélectionnez votre quartier</option>
+                        <option value="centre-ville">Centre-Ville</option>
+                        <option value="rohero">Rohero</option>
+                        <option value="kigobe">Kigobe</option>
+                        <option value="kamenge">Kamenge</option>
+                        <option value="kinindo">Kinindo</option>
+                        <option value="mutanga">Mutanga</option>
+                        <option value="nyakabiga">Nyakabiga</option>
+                        <option value="buyenzi">Buyenzi</option>
+                        <option value="bwiza">Bwiza</option>
+                        <option value="cibitoke">Cibitoke</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="type">Type d'incident *</label>
+                    <select id="type" name="type" required>
+                        <option value="">Sélectionnez le type</option>
+                        <option value="infrastructure">Infrastructure</option>
+                        <option value="securite">Sécurité</option>
+                        <option value="sante">Santé</option>
+                        <option value="environnement">Environnement</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Description du problème *</label>
+                    <textarea id="description" name="description" rows="5" required placeholder="Décrivez le problème en détail..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Envoyer le signalement</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Section Services Publics -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Services Publics</h2>
+            <p class="section-subtitle">Accédez rapidement aux démarches administratives courantes</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🆔</div>
+                    <h3>Pièce d'identité</h3>
+                    <p>Demande et renouvellement de carte d'identité</p>
+                    <a href="#" class="service-link">En savoir plus</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📜</div>
+                    <h3>Actes de naissance</h3>
+                    <p>Demande d'extrait d'acte de naissance</p>
+                    <a href="#" class="service-link">En savoir plus</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Certificat de résidence</h3>
+                    <p>Attestation de domicile et certificat de résidence</p>
+                    <a href="#" class="service-link">En savoir plus</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Permis de construire</h3>
+                    <p>Demande d'autorisation de construction</p>
+                    <a href="#" class="service-link">En savoir plus</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Immatriculation</h3>
+                    <p>Immatriculation de véhicule</p>
+                    <a href="#" class="service-link">En savoir plus</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📞</div>
+                    <h3>Contact</h3>
+                    <p>Coordonnées des services municipaux</p>
+                    <a href="#" class="service-link">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bujumbura Connect</h3>
+                    <p>Plateforme de digitalisation pour une meilleure gouvernance locale</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens utiles</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#actualites">Actualités</a></li>
+                        <li><a href="#signalement">Signalement</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Mairie de Bujumbura</p>
+                    <p>Email: contact@bujumbura.bi</p>
+                    <p>Tél: +257 XX XX XX XX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bujumbura Connect. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de confirmation -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="success-icon">✓</div>
+                <h3>Signalement transmis</h3>
+                <p>Votre signalement a été transmis au chef de quartier. Vous recevrez une réponse dans les plus brefs délais.</p>
+                <button class="modal-button" id="closeModalBtn">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
